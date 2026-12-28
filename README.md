@@ -1,12 +1,14 @@
-# Hi, I'm Mariia 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/copper-fox-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/copper-fox-light.svg">
+  <img alt="Mariia Lagutina — AI Engineer, Applied Mechanics MSc, Trustworthy Machine Learning. Engineer by education, researcher by nature." src="assets/copper-fox-light.svg" width="100%">
+</picture>
 
-**AI Engineer · Applied Mechanics MSc · Trustworthy Machine Learning**
-
-Student at 42 Heilbronn, Germany.
+MSc in Applied Mechanics · AI Engineering · Student at 42 Heilbronn, Germany.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mariia_Lagutina-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariia-lagutina/) [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/MariiaLagutina/badge.svg)](https://hub.xerj.org/contributors/MariiaLagutina)
 
-I'm an engineer by education and a researcher by nature.
+**Currently looking for a PhD position in trustworthy machine learning and evaluation reliability.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mariia-lagutina/).
 
 I build AI systems and investigate not only whether they work, but why they work, where they fail, and under which conditions their results can be trusted.
 
@@ -14,7 +16,7 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ---
 
-### 🔬 Research Interests
+## Research Interests
 
 - Trustworthy machine learning and evaluation reliability
 - LLM-as-a-judge and human–model agreement
@@ -24,22 +26,26 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ---
 
-### 🚀 Featured Projects
+## Featured Projects
 
-#### [FREDL](https://github.com/MariiaLagutina/FREDL)
+### [FREDL](https://github.com/MariiaLagutina/FREDL)
 
-*An independent research and engineering project exploring evidence-based retrieval and AI-assisted learning.*
+*An open-source research prototype for evidence-based retrieval and learning memory in technical PDFs. Designed to preserve the exact source of each passage together with the question that made it matter.*
+
+`Trustworthy ML` · `RAG` · `Evaluation` · `Python` · `TypeScript`
 
 - Experimental comparison of lexical, semantic and hybrid retrieval.
-- Investigation of LLM-based evaluation reliability through blinded human assessments and statistical agreement metrics.
+- Investigation of LLM-based evaluation reliability through my own blinded human review and statistical agreement metrics.
 - Analysis of embedding truncation, retrieval failure modes and grounded generation.
 - PDF ingestion, structure-aware chunking and exact source provenance.
 - Interactive frontend prototype using React, TypeScript and Vite.
 - Documented research methodology, experimental results, limitations and product decisions.
 
-#### [Agent 2.0](https://github.com/MariiaLagutina/Agent-2.0)
+### [Agent 2.0](https://github.com/MariiaLagutina/Agent-2.0)
 
 *An autonomous coding agent under collaborative development, targeting MBPP and SWE-bench.*
+
+`Agent systems` · `Python` · `Testing` · `Software architecture`
 
 - Framework-independent agent architecture with explicit component interfaces.
 - LLM provider abstraction, HTTP adapters and configuration management.
@@ -47,7 +53,11 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 - Benchmark-oriented design, deterministic test doubles and failure recovery planning.
 - Collaborative engineering with Jira, architectural decision records, pull requests, code reviews and automated CI.
 
-#### [Local RAG Pipeline](https://github.com/MariiaLagutina/RAG)
+---
+
+## Additional Projects
+
+### [Local RAG Pipeline](https://github.com/MariiaLagutina/RAG)
 
 *A deterministic, evaluation-first RAG system for the vLLM codebase.*
 
@@ -56,15 +66,16 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 - Documented retrieval experiments: 88% Docs Recall@5 and 78.8% Code Recall@5.
 - Comprehensive automated test suite with 622 passing tests at the documented evaluation point.
 
-#### [Mariia's Airlanes](https://github.com/MariiaLagutina/42_Fly-in)
+### [Mariia's Airlanes](https://github.com/MariiaLagutina/42_Fly-in)
 
 *A transport simulation with cooperative space-time planning.*
 
 - Capacity-aware routing, scheduling and deadlock avoidance.
 - Event-driven architecture and interactive Pygame visualization.
 - Immutable simulation results and automated testing.
+- A commit adding a reproducible performance benchmark was selected for the [XERJ Corpus Hub](https://hub.xerj.org/contributors/MariiaLagutina), an open reference corpus for AI coding agents.
 
-#### [Codexion](https://github.com/MariiaLagutina/42_Codexion)
+### [Codexion](https://github.com/MariiaLagutina/42_Codexion)
 
 *A concurrent systems simulation in C.*
 
@@ -74,7 +85,7 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ---
 
-### 🛠 Technical Skills
+## Technical Skills
 
 | Area | Technologies & Methods |
 | --- | --- |
@@ -90,7 +101,7 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ---
 
-### 📐 Academic & Teaching Background
+## Academic & Teaching Background
 
 - MSc in Applied Mechanics, Peter the Great St. Petersburg Polytechnic University.
 - Master's research on nonlinear finite element modeling and numerical validation for ITER diagnostic components.
@@ -99,7 +110,7 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ---
 
-### 💡 Engineering & Research Philosophy
+## Engineering & Research Philosophy
 
 - Define assumptions before drawing conclusions.
 - Measure behavior rather than relying on successful demonstrations.
