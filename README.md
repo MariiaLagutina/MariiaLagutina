@@ -1,12 +1,13 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/copper-fox-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/copper-fox-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/copper-fox-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/copper-fox-light.svg">
   <img alt="Mariia Lagutina — AI Engineer, Applied Mechanics MSc, Trustworthy Machine Learning. Engineer by education, researcher by nature." src="assets/copper-fox-light.svg" width="100%">
 </picture>
 
-MSc in Applied Mechanics · AI Engineering · Student at 42 Heilbronn, Germany.
+Student at 42 Heilbronn, Germany.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mariia_Lagutina-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariia-lagutina/) [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/MariiaLagutina/badge.svg)](https://hub.xerj.org/contributors/MariiaLagutina)
+[LinkedIn](https://www.linkedin.com/in/mariia-lagutina/) · [XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/MariiaLagutina)
 
 **Currently looking for a PhD position in trustworthy machine learning and evaluation reliability.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mariia-lagutina/).
 
@@ -14,9 +15,7 @@ I build AI systems and investigate not only whether they work, but why they work
 
 My background in applied mechanics, mathematical modeling and numerical simulation shapes my approach to AI engineering: reproducible experiments, measurable behavior, explicit assumptions and rigorous validation.
 
----
-
-## Research Interests
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/research-dark.svg"><img src="assets/profile/research-light.svg" alt="" width="26"></picture> Research Interests
 
 - Trustworthy machine learning and evaluation reliability
 - LLM-as-a-judge and human–model agreement
@@ -24,15 +23,15 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 - Representation learning and identifiability
 - Inverse problems and computational modeling under uncertainty
 
----
-
-## Featured Projects
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/featured-dark.svg"><img src="assets/profile/featured-light.svg" alt="" width="26"></picture> Featured Projects
 
 ### [FREDL](https://github.com/MariiaLagutina/FREDL)
 
-*An open-source research prototype for evidence-based retrieval and learning memory in technical PDFs. Designed to preserve the exact source of each passage together with the question that made it matter.*
+An open-source research prototype for evidence-based retrieval and learning memory in technical PDFs. Designed to preserve the exact source of each passage together with the question that made it matter.
 
-`Trustworthy ML` · `RAG` · `Evaluation` · `Python` · `TypeScript`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/fredl-dark.svg"><img src="assets/profile/fredl-light.svg" alt="Technical PDFs feed lexical, semantic and hybrid retrieval, preserving evidence and memory with exact source provenance." width="560"></picture>
+
+Trustworthy ML · RAG · Evaluation · Python · TypeScript
 
 - Experimental comparison of lexical, semantic and hybrid retrieval.
 - Investigation of LLM-based evaluation reliability through my own blinded human review and statistical agreement metrics.
@@ -43,9 +42,13 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ### [Agent 2.0](https://github.com/MariiaLagutina/Agent-2.0)
 
-*An autonomous coding agent under collaborative development, targeting MBPP and SWE-bench.*
+An autonomous coding agent under collaborative development, targeting MBPP and SWE-bench.
 
-`Agent systems` · `Python` · `Testing` · `Software architecture`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/agent-dark.svg"><img src="assets/profile/agent-light.svg" alt="Conceptual architecture under development: task enters an agent loop that exchanges requests and results with the LLM provider and planned sandbox and MCP integrations; agent output is evaluated against benchmarks." width="560"></picture>
+
+Dashed connection: planned integration.
+
+Agent systems · Python · Testing · Software architecture
 
 - Framework-independent agent architecture with explicit component interfaces.
 - LLM provider abstraction, HTTP adapters and configuration management.
@@ -53,64 +56,49 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 - Benchmark-oriented design, deterministic test doubles and failure recovery planning.
 - Collaborative engineering with Jira, architectural decision records, pull requests, code reviews and automated CI.
 
----
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/additional-dark.svg"><img src="assets/profile/additional-light.svg" alt="" width="26"></picture> Additional Projects
 
-## Additional Projects
+- **[Local RAG Pipeline](https://github.com/MariiaLagutina/RAG)** — A deterministic, evaluation-first RAG system for the vLLM codebase.
 
-### [Local RAG Pipeline](https://github.com/MariiaLagutina/RAG)
+  Custom BM25 implementation, semantic embeddings and weighted reciprocal rank fusion. Local Qwen inference, source-exact retrieval and citation validation. Documented retrieval experiments: 88% Docs Recall@5 and 78.8% Code Recall@5. Comprehensive automated test suite with 622 passing tests at the documented evaluation point.
 
-*A deterministic, evaluation-first RAG system for the vLLM codebase.*
+- **[Mariia's Airlanes](https://github.com/MariiaLagutina/42_Fly-in)** — A transport simulation with cooperative space-time planning.
 
-- Custom BM25 implementation, semantic embeddings and weighted reciprocal rank fusion.
-- Local Qwen inference, source-exact retrieval and citation validation.
-- Documented retrieval experiments: 88% Docs Recall@5 and 78.8% Code Recall@5.
-- Comprehensive automated test suite with 622 passing tests at the documented evaluation point.
+  Capacity-aware routing, scheduling and deadlock avoidance. Event-driven architecture and interactive Pygame visualization. Immutable simulation results and automated testing. A commit adding a reproducible performance benchmark was selected for the [XERJ Corpus Hub](https://hub.xerj.org/contributors/MariiaLagutina), an open reference corpus for AI coding agents.
 
-### [Mariia's Airlanes](https://github.com/MariiaLagutina/42_Fly-in)
+- **[Codexion](https://github.com/MariiaLagutina/42_Codexion)** — A concurrent systems simulation in C.
 
-*A transport simulation with cooperative space-time planning.*
+  POSIX threads, mutexes and condition variables. FIFO and Earliest Deadline First scheduling. Shared resource management and concurrency validation.
 
-- Capacity-aware routing, scheduling and deadlock avoidance.
-- Event-driven architecture and interactive Pygame visualization.
-- Immutable simulation results and automated testing.
-- A commit adding a reproducible performance benchmark was selected for the [XERJ Corpus Hub](https://hub.xerj.org/contributors/MariiaLagutina), an open reference corpus for AI coding agents.
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skills-dark.svg"><img src="assets/profile/skills-light.svg" alt="" width="26"></picture> Technical Skills
 
-### [Codexion](https://github.com/MariiaLagutina/42_Codexion)
+- **Research & AI**
+  - **Research & Evaluation:** Experimental design, retrieval metrics, statistical agreement, failure analysis, reproducibility
+  - **AI Engineering:** LLMs, RAG, BM25, embeddings, RRF, Hugging Face Transformers, Sentence Transformers, constrained decoding, function calling
 
-*A concurrent systems simulation in C.*
+- **Application engineering**
+  - **Languages:** Python, C, JavaScript, TypeScript
+  - **Backend:** FastAPI, Pydantic, REST APIs, HTTPX
+  - **Frontend:** React, Vite, Pygame
 
-- POSIX threads, mutexes and condition variables.
-- FIFO and Earliest Deadline First scheduling.
-- Shared resource management and concurrency validation.
+- **Systems & architecture**
+  - **Systems:** Linux, concurrency, POSIX threads, resource management
+  - **Software Architecture:** Modular design, dependency boundaries, interface contracts, ADRs, event-driven architecture
 
----
+- **Engineering workflow**
+  - Git, GitHub Actions, Jira, pytest, mypy, Ruff, Flake8, uv, Make, CI/CD
 
-## Technical Skills
+- **Currently developing**
+  - Docker-based isolation, MCP integration, autonomous agent systems
 
-| Area | Technologies & Methods |
-| --- | --- |
-| Languages | Python, C, JavaScript, TypeScript |
-| AI Engineering | LLMs, RAG, BM25, embeddings, RRF, Hugging Face Transformers, Sentence Transformers, constrained decoding, function calling |
-| Backend | FastAPI, Pydantic, REST APIs, HTTPX |
-| Frontend | React, Vite, Pygame |
-| Systems | Linux, concurrency, POSIX threads, resource management |
-| Software Architecture | Modular design, dependency boundaries, interface contracts, ADRs, event-driven architecture |
-| Research & Evaluation | Experimental design, retrieval metrics, statistical agreement, failure analysis, reproducibility |
-| Engineering Tools | Git, GitHub Actions, Jira, pytest, mypy, Ruff, Flake8, uv, Make, CI/CD |
-| Currently developing | Docker-based isolation, MCP integration, autonomous agent systems |
-
----
-
-## Academic & Teaching Background
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/academic-dark.svg"><img src="assets/profile/academic-light.svg" alt="" width="26"></picture> Academic & Teaching Background
 
 - MSc in Applied Mechanics, Peter the Great St. Petersburg Polytechnic University.
 - Master's research on nonlinear finite element modeling and numerical validation for ITER diagnostic components.
 - Background in computational mechanics, control theory and digital twins.
 - Three years of teaching experience.
 
----
-
-## Engineering & Research Philosophy
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/philosophy-dark.svg"><img src="assets/profile/philosophy-light.svg" alt="" width="26"></picture> Engineering & Research Philosophy
 
 - Define assumptions before drawing conclusions.
 - Measure behavior rather than relying on successful demonstrations.
