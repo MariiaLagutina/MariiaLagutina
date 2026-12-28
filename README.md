@@ -5,7 +5,10 @@
   <img alt="Mariia Lagutina — AI Engineer, Applied Mechanics MSc, Trustworthy Machine Learning. Engineer by education, researcher by nature." src="assets/copper-fox-light.svg" width="100%">
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/mariia-lagutina/) · [XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/MariiaLagutina)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mariia-lagutina/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/badge-linkedin-dark.svg"><img src="assets/profile/badge-linkedin-light.svg" alt="LinkedIn" width="146" height="40"></picture></a>
+  <a href="https://hub.xerj.org/contributors/MariiaLagutina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/badge-xerj-dark.svg"><img src="assets/profile/badge-xerj-light.svg" alt="XERJ Corpus Hub contributor" width="146" height="40"></picture></a>
+</p>
 
 I build AI systems and investigate not only whether they work, but why they work, where they fail, and under which conditions their results can be trusted.
 
