@@ -5,9 +5,9 @@
   <img alt="Mariia Lagutina — AI Engineer, Applied Mechanics MSc, Trustworthy Machine Learning. Engineer by education, researcher by nature." src="assets/copper-fox-light.svg" width="100%">
 </picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mariia-lagutina/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/badge-linkedin-dark.svg"><img src="assets/profile/badge-linkedin-light.svg" alt="LinkedIn" width="146" height="40"></picture></a>
-  <a href="https://hub.xerj.org/contributors/MariiaLagutina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/badge-xerj-dark.svg"><img src="assets/profile/badge-xerj-light.svg" alt="XERJ Corpus Hub contributor" width="146" height="40"></picture></a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/mariia-lagutina/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/badge-linkedin-dark.svg"><img src="assets/profile/badge-linkedin-light.svg" alt="LinkedIn" width="89" height="28"></picture></a>
+  <a href="https://hub.xerj.org/contributors/MariiaLagutina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/badge-xerj-dark.svg"><img src="assets/profile/badge-xerj-light.svg" alt="XERJ Corpus Hub contributor" width="206" height="28"></picture></a>
 </p>
 
 I build AI systems and investigate not only whether they work, but why they work, where they fail, and under which conditions their results can be trusted.
@@ -24,7 +24,7 @@ My background in applied mechanics, mathematical modeling and numerical simulati
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/featured-dark.svg"><img src="assets/profile/featured-light.svg" alt="" width="26"></picture> Featured Projects
 
-### [FREDL](https://github.com/MariiaLagutina/FREDL)
+### <a href="https://github.com/MariiaLagutina/FREDL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-fredl-dark.svg"><img src="assets/profile/title-fredl-light.svg" alt="FREDL" width="103" height="34"></picture></a>
 
 An open-source research prototype for evidence-based retrieval and learning memory in technical PDFs. Designed to preserve the exact source of each passage together with the question that made it matter.
 
@@ -39,7 +39,7 @@ Trustworthy ML · RAG · Evaluation · Python · TypeScript
 - Interactive frontend prototype using React, TypeScript and Vite.
 - Documented research methodology, experimental results, limitations and product decisions.
 
-### [Agent 2.0](https://github.com/MariiaLagutina/Agent-2.0)
+### <a href="https://github.com/MariiaLagutina/Agent-2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-agent-dark.svg"><img src="assets/profile/title-agent-light.svg" alt="Agent 2.0" width="123" height="34"></picture></a>
 
 An autonomous coding agent under collaborative development, targeting MBPP and SWE-bench.
 
@@ -57,15 +57,15 @@ Agent systems · Python · Testing · Software architecture
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/additional-dark.svg"><img src="assets/profile/additional-light.svg" alt="" width="26"></picture> Additional Projects
 
-- **[Local RAG Pipeline](https://github.com/MariiaLagutina/RAG)** — A deterministic, evaluation-first RAG system for the vLLM codebase.
+- <a href="https://github.com/MariiaLagutina/RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-rag-dark.svg"><img src="assets/profile/title-rag-light.svg" alt="Local RAG Pipeline" width="165" height="25"></picture></a> — A deterministic, evaluation-first RAG system for the vLLM codebase.
 
   Custom BM25 implementation, semantic embeddings and weighted reciprocal rank fusion. Local Qwen inference, source-exact retrieval and citation validation. Documented retrieval experiments: 88% Docs Recall@5 and 78.8% Code Recall@5. Comprehensive automated test suite with 622 passing tests at the documented evaluation point.
 
-- **[Mariia's Airlanes](https://github.com/MariiaLagutina/42_Fly-in)** — A transport simulation with cooperative space-time planning.
+- <a href="https://github.com/MariiaLagutina/42_Fly-in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-airlanes-dark.svg"><img src="assets/profile/title-airlanes-light.svg" alt="Mariia&#x27;s Airlanes" width="146" height="25"></picture></a> — A transport simulation with cooperative space-time planning.
 
   Capacity-aware routing, scheduling and deadlock avoidance. Event-driven architecture and interactive Pygame visualization. Immutable simulation results and automated testing. A commit adding a reproducible performance benchmark was selected for the [XERJ Corpus Hub](https://hub.xerj.org/contributors/MariiaLagutina), an open reference corpus for AI coding agents.
 
-- **[Codexion](https://github.com/MariiaLagutina/42_Codexion)** — A concurrent systems simulation in C.
+- <a href="https://github.com/MariiaLagutina/42_Codexion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-codexion-dark.svg"><img src="assets/profile/title-codexion-light.svg" alt="Codexion" width="99" height="25"></picture></a> — A concurrent systems simulation in C.
 
   POSIX threads, mutexes and condition variables. FIFO and Earliest Deadline First scheduling. Shared resource management and concurrency validation.
 
