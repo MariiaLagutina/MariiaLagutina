@@ -5,11 +5,7 @@
   <img alt="Mariia Lagutina — AI Engineer, Applied Mechanics MSc, Trustworthy Machine Learning. Engineer by education, researcher by nature." src="assets/copper-fox-light.svg" width="100%">
 </picture>
 
-Student at 42 Heilbronn, Germany.
-
 [LinkedIn](https://www.linkedin.com/in/mariia-lagutina/) · [XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/MariiaLagutina)
-
-**Currently looking for a PhD position in trustworthy machine learning and evaluation reliability.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mariia-lagutina/).
 
 I build AI systems and investigate not only whether they work, but why they work, where they fail, and under which conditions their results can be trusted.
 
